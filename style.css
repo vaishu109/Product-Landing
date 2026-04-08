@@ -1,0 +1,186 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:#f5f5f5;
+}
+
+section{
+padding:80px 10%;
+}
+
+/* NAV */
+header{
+display:flex;
+justify-content:space-between;
+padding:15px 60px;
+position:fixed;
+width:100%;
+background:rgba(0,0,0,0.5);
+backdrop-filter:blur(10px);
+}
+
+nav a{
+margin:0 15px;
+color:white;
+text-decoration:none;
+}
+
+nav a:hover{
+color:#00c6ff;
+}
+
+/* HERO */
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.8)),
+url("https://www.slashgear.com/img/gallery/the-pixel-watch-needs-to-happen-fast-heres-why/AndroidWearFall2017_RUgHyqG.max-1000x1000.jpg");
+background-size:cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+}
+
+.hero-title{
+font-family:'Orbitron',sans-serif;
+font-size:3.5rem;
+color:white;
+text-shadow:0 0 20px rgba(0,198,255,0.8);
+}
+
+/* BUTTON */
+button{
+padding:12px 28px;
+border:none;
+border-radius:30px;
+background:linear-gradient(45deg,#00c6ff,#0072ff);
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:translateY(-2px);
+box-shadow:0 8px 20px rgba(0,114,255,0.5);
+}
+
+/* FEATURES */
+.features-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.feature-card{
+background:rgba(255,255,255,0.08);
+border-radius:15px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.feature-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.feature-card:hover{
+transform:translateY(-10px);
+}
+
+/* PERSONALIZE */
+.personalize-container{
+position:relative;
+}
+
+.personalize img{
+width:100%;
+height:400px;
+object-fit:cover;
+filter:brightness(70%);
+}
+
+.overlay-text{
+position:absolute;
+top:50%;
+left:8%;
+transform:translateY(-50%);
+}
+
+/* PRICING */
+.pricing-container{
+display:flex;
+gap:30px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.price-card{
+background:rgba(255,255,255,0.06);
+padding:25px;
+border-radius:15px;
+width:280px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.price-card:hover{
+transform:translateY(-10px);
+}
+
+.price{
+font-size:28px;
+color:#00c6ff;
+}
+
+.popular{
+border:2px solid #00c6ff;
+}
+
+.badge{
+position:absolute;
+background:#00c6ff;
+padding:5px 10px;
+}
+
+/* CONTACT */
+.contact{
+text-align:center;
+}
+
+input{
+padding:10px;
+margin:10px;
+border-radius:5px;
+border:none;
+}
+
+/* MODAL */
+.modal{
+display:none;
+position:fixed;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.7);
+}
+
+.modal-content{
+background:white;
+color:black;
+padding:20px;
+margin:10% auto;
+width:300px;
+border-radius:10px;
+}
+
+.close{
+cursor:pointer;
+float:right;
+}

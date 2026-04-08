@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartWatch Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Orbitron:wght@600&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header>
+        <h2>SmartWatch</h2>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Future on Your Wrist</h1>
+            <p>Smart technology meets elegant design</p>
+            <button onclick="scrollToSection('pricing')">Buy Now</button>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="features">
+        <h2>Smart Features</h2>
+        <div class="features-container">
+            <div class="feature-card">
+                <img src="https://tse2.mm.bing.net/th/id/OIP.etgdOj8fDB9zE5BeHeauOgHaIQ?rs=1&pid=ImgDetMain&o=7&rm=3">
+                <h3>Heart Tracking</h3>
+                <p>Monitor your heart rate in real time.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="https://www.talkaboutsleep.com/wp-content/uploads/2020/07/Best-Sleep-Trackers-1024x512.jpg">
+                <h3>Sleep Monitor</h3>
+                <p>Track and improve your sleep quality.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="https://tse3.mm.bing.net/th/id/OIP.p1Yrduagh2QWSSrm4c9c8AHaE8?rs=1&pid=ImgDetMain&o=7&rm=3">
+                <h3>Long Battery</h3>
+                <p>Enjoy up to 10 days of battery life.</p>
+            </div>
+
+            <div class="feature-card">
+                <img src="https://barkingdrum.com/wp-content/uploads/2022/09/Apple-Watch-Series-7.jpg">
+                <h3>Smart Display</h3>
+                <p>Bright and responsive touchscreen.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PERSONALIZE -->
+    <section class="personalize">
+        <div class="personalize-container">
+            <img
+                src="https://www.apple.com/v/watch/bm/images/overview/consider_modals/personalize/modal_personalization_faces__dt4bv5x3obo2_xlarge.jpg">
+
+            <div class="overlay-text">
+                <h2>Personalize Your Style</h2>
+                <p>Choose from hundreds of watch faces.</p>
+                <button id="exploreBtn">Explore</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="pricing">
+        <h2>Choose Your Plan</h2>
+
+        <div class="pricing-container">
+
+            <div class="price-card">
+                <h3>Basic</h3>
+                <p class="price">₹1999</p>
+                <ul>
+                    <li>✔ Heart Tracking</li>
+                    <li>✔ Sleep Monitor</li>
+                    <li>❌ Custom Faces</li>
+                </ul>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="price-card popular">
+                <span class="badge">Best Value</span>
+                <h3>Pro</h3>
+                <p class="price">₹2999</p>
+                <ul>
+                    <li>✔ All Features</li>
+                    <li>✔ Custom Faces</li>
+                    <li>✔ Waterproof</li>
+                </ul>
+                <button>Buy Now</button>
+            </div>
+
+            <div class="price-card">
+                <h3>Premium</h3>
+                <p class="price">₹3999</p>
+                <ul>
+                    <li>✔ Everything Included</li>
+                    <li>✔ 10 Days Battery</li>
+                    <li>✔ Priority Support</li>
+                </ul>
+                <button>Buy Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name"><br>
+            <input type="email" id="email" placeholder="Your Email"><br>
+            <button type="submit">Submit</button>
+        </form>
+
+    </section>
+
+    <!-- PAYMENT MODAL -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Select Payment Method</h3>
+
+            <select id="method">
+                <option value="">Select</option>
+                <option>UPI</option>
+                <option>Credit/Debit Card</option>
+                <option>Cash on Delivery</option>
+            </select>
+
+            <button id="payBtn">Pay Now</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 SmartWatch Pro</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
